@@ -1,0 +1,311 @@
+{
+  "sets": [
+  {
+    "id": 1,
+    "name": "BT-01: Set New Evolution",
+    "code": "BT1",
+    "type": "set",
+    "release_date": "2024-06-28",
+    "image": "",
+    "content": {
+      "cards": 115,
+      "common": 46,
+      "uncommon": 30,
+      "rare": 28,
+      "super_rare": 10,
+      "secret_rare": 2,
+      "alternative_art": 14,
+      "topper": 5
+    }
+  },
+  {
+    "id": 2,
+    "name": "BT-02: Set Ultimate Power",
+    "code": "BT2",
+    "type": "set",
+    "release_date": "2024-06-28",
+    "image": "",
+    "content": {
+      "cards": 112,
+      "common": 44,
+      "uncommon": 30,
+      "rare": 26,
+      "super_rare": 10,
+      "secret_rare": 2,
+      "alternative_art": 12,
+      "topper": 5
+    }
+  },
+  {
+    "id": 3,
+    "name": "BT-03: Set Union Impact",
+    "code": "BT3",
+    "type": "set",
+    "release_date": "2024-06-28",
+    "image": "",
+    "content": {
+      "cards": 112,
+      "common": 44,
+      "uncommon": 30,
+      "rare": 26,
+      "super_rare": 10,
+      "secret_rare": 2,
+      "alternative_art": 12,
+      "topper": 6
+    }
+  },
+  {
+    "id": 4,
+    "name": "BT01-03: Set Release Special Ver.1.0",
+    "code": "especial 1",
+    "type": "set",
+    "release_date": "2024-06-28",
+    "image": "",
+    "content": {
+      "cards": 187,
+      "common": 69,
+      "uncommon": 50,
+      "rare": 45,
+      "super_rare": 20,
+      "secret_rare": 3,
+      "alternative_art": 17,
+      "topper": 10
+    }
+  },
+  {
+    "id": 5,
+    "name": "BT01-03: Set Release Special Ver.1.5",
+    "code": "especial 1.5",
+    "type": "set",
+    "release_date": "2024-06-28",
+    "image": "",
+    "content": {
+      "cards": 152,
+      "common": 64,
+      "uncommon": 40,
+      "rare": 35,
+      "super_rare": 10,
+      "secret_rare": 3,
+      "alternative_art": 11,
+      "topper": 10
+    }
+  }
+],
+
+
+
+
+  "boosters": [
+    {
+      "id": 1,
+      "name": "BT-01: Booster New Evolution",
+      "code": "BT1",
+      "type": "booster",
+      "discount": true,
+      "discount_price": 500,
+      "price": 5000,
+      "stock": 5,
+      "image": "https://en.digimoncard.com/images/products/pack/ver1/img_pkg.png",
+      "booster": 
+        {
+        "pack": 7,
+        "common": 4,
+        "uncommon": 1,
+        "index": 1,
+        "more_rares": 1
+       }   
+    },
+    {
+      "id": 2,
+      "name": "BT-01: Booster box New Evolution",
+      "code": "BT1",
+      "type": "box",
+      "discount": true,
+      "discount_price": 15000,
+      "price": 120000,
+      "stock": 5,
+      "image": "https://m.media-amazon.com/images/I/91r+Rs0f+jL.jpg",
+      "booster": 
+        {
+        "pack": 24,
+        "common": 96,
+        "uncommon": 24,
+        "rare": 20,
+        "super_rare": 3,
+        "index": 24,
+        "more_rares": 1,
+        "topper": 1
+       }  
+    },
+    {
+      "id": 3,
+      "name": "BT-02: Booster Ultimate Power",
+      "code": "BT2",
+      "type": "booster",
+      "discount": false,
+      "discount_price": 0,
+      "price": 5000,
+      "stock": 5,
+      "image": "https://en.digimoncard.com/images/products/pack/ver2/img_pkg.png",
+      "booster":
+        {
+        "pack": 7,
+        "common": 4,
+        "uncommon": 1,
+        "index": 1,
+        "more_rares": 1
+       }    
+    },
+    {
+      "id": 4,
+      "name": "BT-02: Booster box Ultimate Power",
+      "code": "BT2",
+      "type": "box",
+      "discount": false,
+      "discount_price": 0,
+      "price": 120000,
+      "stock": 5,
+      "image": "https://m.media-amazon.com/images/I/91YSnCdkHNL.jpg",
+      "booster": 
+        {
+        "pack": 24,
+        "common": 96,
+        "uncommon": 24,
+        "rare": 20,
+        "super_rare": 3,
+        "index": 24,
+        "more_rares": 1,
+        "topper": 1
+       }  
+    },
+    {
+      "id": 5,
+      "name": "BT-03: Booster Union impact",
+      "code": "BT3",
+      "type": "booster",
+      "discount": false,
+      "discount_price": 0,
+      "price": 5000,
+      "stock": 5,
+      "image": "https://en.digimoncard.com/images/products/pack/ver3/img_pkg.png",
+      "booster":
+        {
+        "pack": 7,
+        "common": 4,
+        "uncommon": 1,
+        "index": 1,
+        "more_rares": 1
+       }    
+    },
+    {
+      "id": 6,
+      "name": "BT-03: Booster box Union impact",
+      "code": "BT3",
+      "type": "box",
+      "discount": false,
+      "discount_price": 0,
+      "price": 120000,
+      "stock": 5,
+      "image": "https://m.media-amazon.com/images/I/71Owv0HbhKL._AC_SL1001_.jpg",
+      "booster": 
+        {
+        "pack": 24,
+        "common": 96,
+        "uncommon": 24,
+        "rare": 20,
+        "super_rare": 3,
+        "index": 24,
+        "more_rares": 1,
+        "topper": 1
+       }  
+    },
+    {
+      "id": 7,
+      "name": "BT01-03: Release Special Booster Ver.1.0",
+      "code": "especial 1",
+      "type": "booster",
+      "discount": false,
+      "discount_price": 0,
+      "price": 7000,
+      "stock": 5,
+      "image": "https://world.digimoncard.com/images/products/pack/ver2/img_pkg.png",
+      "booster": 
+        {
+        "pack": 13,
+        "common": 7,
+        "uncommon": 3,
+        "rare": 1,
+        "index": 1,
+        "more_rares": 1
+       }   
+    },
+    {
+      "id": 8,
+      "name": "BT01-03: Release Special Booster box Ver.1.0",
+      "code": "especial 1",
+      "type": "box",
+      "discount": false,
+      "discount_price": 0,
+      "price": 150000,
+      "stock": 5,
+      "image": "https://i.ebayimg.com/images/g/ddMAAOSwI81kuUea/s-l400.png",
+      "booster": 
+        {
+        "pack": 24,
+        "common": 168,
+        "uncommon": 72,
+        "rare": 39,
+        "super_rare": 7,
+        "alternative_art": 1,
+        "index": 24,
+        "more_rares": 1,
+        "topper": 1,
+        "promo": 1
+       }  
+    },
+    {
+      "id": 9,
+      "name": "BT01-03: Release Special Booster Ver.1.5",
+      "code": "especial 1.5",
+      "type": "booster",
+      "discount": false,
+      "discount_price": 0,
+      "price": 7000,
+      "stock": 5,
+      "image": "https://world.digimoncard.com/images/products/pack/ver3/img_pkg.png",
+      "booster": 
+        {
+        "pack": 13,
+        "common": 7,
+        "uncommon": 3,
+        "rare": 1,
+        "index": 1,
+        "more_rares": 1
+       }   
+    },
+    {
+      "id": 10,
+      "name": "BT01-03: Release Special Booster box Ver.1.5",
+      "code": "especial 1.5",
+      "type": "box",
+      "discount": false,
+      "discount_price": 0,
+      "price": 150000,
+      "stock": 5,
+      "image": "https://m.media-amazon.com/images/I/71Owv0HbhKL._AC_SL1001_.jpg",
+      "booster": 
+        {
+        "pack": 24,
+        "common": 168,
+        "uncommon": 72,
+        "rare": 39,
+        "super_rare": 7,
+        "alternative_art": 1,
+        "index": 24,
+        "more_rares": 1,
+        "topper": 1,
+        "promo": 1
+       }  
+    }
+  ]
+}
